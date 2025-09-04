@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="2560" height="1271" viewBox="0 0 2560 1271" xml:space="preserve">
+<desc>Created with Fabric.js 6.7.0</desc>
+<defs>
+</defs>
+<g transform="matrix(4.3975 0 0 4.3975 1184.9175 635.5)"  >
+<circle style="stroke: rgb(44,62,80); stroke-width: 4; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(52,152,219); fill-rule: nonzero; opacity: 1;"  cx="0" cy="0" r="80" />
+</g>
+<g transform="matrix(7.8748 0 0 12.6316 1182.658 633.2415)" style=""  >
+		<text xml:space="preserve" font-family="Arial" font-size="16" font-style="normal" font-weight="normal" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1; text-decoration-thickness: 24772111867957.066%; white-space: pre;" ><tspan x="-33.7891" y="5.0262" >Test SVG</tspan></text>
+</g>
+</svg>
